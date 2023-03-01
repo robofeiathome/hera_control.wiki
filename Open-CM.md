@@ -7,9 +7,9 @@ There are mostly two main software programs to use when working with the Robotis
 [ROBOTIS Software](http://en.robotis.com/service/downloadpage.php?ca_id=10)
 
 # Dynamixel Wizard
-The [Dynamixel Wizard 2.0](https://emanual.robotis.com/docs/en/software/dynamixel/dynamixel_wizard2/) is the leading software you will need to search for the board and the motors to connect. Once you find them, the motors will have their own ids and the board is set for a default number of id 200.
+The [Dynamixel Wizard 2.0](https://emanual.robotis.com/docs/en/software/dynamixel/dynamixel_wizard2/) is the leading software you will need to search for the board and the motors to connect. Once you find them, the motors will have their own IDs and the board is set for a default number of id 200.
 
-Besides the id, there are some settings that you need to be aware of, like the frequency of the motors and the board, as well as its model.
+Besides the ID, there are some settings that you need to be aware of, like the frequency of the motors and the board, as well as its model.
 
 ## Connecting e setting up the OpenCM board:
 
@@ -20,26 +20,22 @@ You should authorize the port to which the USB cable is connected to your comput
 
 After that, in the Dynamixel Wizard software, go to "Options". You need to select the setting for your search including the port, the baud rate and the protocol, as shown. Then, click on scan.
 
-
-<img src="https://user-images.githubusercontent.com/77806100/222141121-4e3942bc-b021-486a-ab3e-489a30190ca5.gif" width="700">
-
+<img src="https://user-images.githubusercontent.com/77806100/222166211-9cdb1d31-fd0d-412c-8ad2-b25a6b5383dd.gif" width="800">
 
 Once it finds the board, there is a need to check if the settings are correct: the board can’t be in the same baud rate as the motors, otherwise, it won't find them afterward. Try putting on the first frequency available, you may need to change this later. Be careful not to change the Baud Rate (Bus), this will end up automatically changing your main Baud Rate (UART) after you selected it. The most important setting is the Dynnamixel Channel, which should be **EXP Board(X-Series)**, if you are using the same Dynamixel models as we are (XM-540 and XM-420).
 
 Click on save and follow the software instructions to power off and restart the board.
 
-
-<img src="https://user-images.githubusercontent.com/77806100/222137979-a41f1b87-2e7a-47f2-a0c3-784af01b1e62.jpg" width="800">
+<img src="https://user-images.githubusercontent.com/77806100/222166926-7e08273c-d97e-440f-a1c3-42e52b7e1460.png" width="800">
 
 ## Connecting e setting up the Dynamixel motors:
 
-With those setting adjusted, you should be able to find the motors. Now, connect the motor cable to the expansion board. Click again on the scan button. You should find a list with the Dynamixel model and the id of each motor.
+With those setting adjusted, you should be able to find the motors. Now, connect the motor cable to the expansion board. Click again on the scan button. You should find a list with the Dynamixel model and the ID of each motor.
 
-<img src="https://user-images.githubusercontent.com/77806100/222146195-ce14bdde-b5c3-46e8-bc67-9cff37f8fe77.gif" width="700">
-
+<img src="https://user-images.githubusercontent.com/77806100/222166253-a880c64d-ff8b-44f6-8ab0-828b58c3a495.gif" width="800">
 
 Notice that all Dynamixel motors have the same Baud Rate while differing from the board's rate.
-If your motors are in different Baud Rates or have different ids than planned, you can change that on each motors setup page. You can also turn on the Torque and move it from this software, to test its motion.
+If your motors are in different Baud Rates or have different IDs than planned, you can change that on each motors setup page. You can also turn on the Torque and move it from this software, to test its motion.
 
 # ROS Command
 
@@ -55,9 +51,11 @@ It will show you the Dynamixels' IDs and Baud Rates, along with their models.
 ## Recovering the firmware
 You may need to recover or update your board's firmware. For that, you should download the [R+ Manager](https://emanual.robotis.com/docs/en/software/rplus2/manager/).
 Start by selecting the OpenCM board on your home page.
+
 <img src="https://user-images.githubusercontent.com/77806100/222157153-b07b7aef-d627-4246-aa81-c40e109b1ffd.gif" width="700">
 
 Afterward, click on Recovery Firmware and follow the steps provided on both the computer and the board.
+
 <img src="https://user-images.githubusercontent.com/77806100/222157143-654ac2c2-6ec7-46c7-bfae-56f60f79ea11.gif" width="700">
 
 ## Testing the board and its firmware
