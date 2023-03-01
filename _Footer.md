@@ -1,1 +1,1 @@
-# [Open CM](https://github.com/robofeiathome/hera_control/wiki/Open-CM)
+## [Open CM](https://github.com/robofeiathome/hera_control/wiki/Open-CM)
