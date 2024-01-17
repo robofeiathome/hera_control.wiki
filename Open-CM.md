@@ -16,7 +16,7 @@ Besides the ID, there are some settings that you need to be aware of, like the f
 Connect the board with a micro-USB cable to the computer and a 12V battery output. Don't connect the motors on the board just yet.
 You should authorize the port to which the USB cable is connected to your computer. For example:
 
-    $ sudo chmod -x /dev/ttyACM0
+    $ sudo chmod +x /dev/ttyACM0
 
 After that, in the Dynamixel Wizard software, go to "Options". You need to select the setting for your search including the port, the baud rate and the protocol, as shown. Then, click on scan.
 
